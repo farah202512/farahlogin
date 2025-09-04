@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.farah3"
+    namespace = "com.example.Raghad"
     compileSdk = 36
 
     defaultConfig {
